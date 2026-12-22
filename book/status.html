@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>前沿状态｜现代基础数学教程</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css?v=mxz118p8">
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('mt-theme');if(t)d.dataset.theme=t;var f=localStorage.getItem('mt-fs');if(f)d.style.setProperty('--fs',f+'px');if(localStorage.getItem('mt-side')==='0')d.classList.add('noside');if(Date.now()-sessionStorage.getItem('mt-turn')<1500)d.classList.add('hold')}catch(e){}})()</script>
+</head>
+<body class="" data-base="" data-assets="../assets/">
+<header id="bar">
+<button id="menu" aria-label="目录" title="目录"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+<a class="home" href="../assets/../index.html">现代基础数学教程</a>
+<div id="back" hidden><button id="back-go" title="返回引用处（B）"></button><button id="back-x" title="清除返回记录" aria-label="清除返回记录">×</button></div>
+<div class="find"><input id="q" type="search" placeholder="搜索定义、定理" autocomplete="off" aria-label="搜索"><div id="hits" hidden></div></div>
+<button id="aa" aria-label="阅读设置" title="阅读设置" aria-expanded="false">Aa</button>
+<div id="set" hidden>
+<div class="row"><span>字号</span><span class="seg"><button id="fs-" aria-label="缩小字号">−</button><output id="fsv"></output><button id="fs+" aria-label="放大字号">+</button></span></div>
+<div class="row"><span>主题</span><span class="seg" id="theme"><button data-v="">自动</button><button data-v="light">浅色</button><button data-v="dark">深色</button></span></div>
+<div class="row"><span>滑动翻页</span><span class="seg" id="pull"><button data-v="">开</button><button data-v="0">关</button></span></div>
+</div>
+<div id="prog"></div>
+</header>
+<nav id="side" aria-label="目录"><div class="nav-in"><details class="vol" open><summary>第一卷 逻辑、集合与数系</summary><div class="nc"><a href="ch01.html"><i>1</i>形式逻辑与演绎体系</a></div><div class="nc"><a href="ch02.html"><i>2</i>公理集合论</a></div><div class="nc"><a href="ch03.html"><i>3</i>自然数与有限组合</a></div><div class="nc"><a href="ch04.html"><i>4</i>整数与初等数论</a></div><div class="nc"><a href="ch05.html"><i>5</i>有理数、实数与复数</a></div><div class="nc"><a href="ch06.html"><i>6</i>可计算性与不完备性</a></div></details><details class="vol"><summary>第二卷 代数结构</summary><div class="nc"><a href="ch07.html"><i>7</i>群、环与域</a></div><div class="nc"><a href="ch08.html"><i>8</i>多项式与代数方程</a></div><div class="nc"><a href="ch09.html"><i>9</i>线性代数</a></div><div class="nc"><a href="ch10.html"><i>10</i>模、张量积与多重线性代数</a></div><div class="nc"><a href="ch11.html"><i>11</i>域扩张与伽罗瓦理论</a></div><div class="nc"><a href="ch12.html"><i>12</i>范畴、函子与同调代数</a></div></details><details class="vol"><summary>第三卷 拓扑与一元分析</summary><div class="nc"><a href="ch13.html"><i>13</i>一般拓扑与度量空间</a></div><div class="nc"><a href="ch14.html"><i>14</i>一元微分学</a></div><div class="nc"><a href="ch15.html"><i>15</i>一元积分学与无穷级数</a></div><div class="nc"><a href="ch16.html"><i>16</i>初等函数与基本常数</a></div></details><details class="vol"><summary>第四卷 几何、多元分析与测度</summary><div class="nc"><a href="ch17.html"><i>17</i>欧氏几何与非欧几何</a></div><div class="nc"><a href="ch18.html"><i>18</i>内积空间与解析几何</a></div><div class="nc"><a href="ch19.html"><i>19</i>射影几何与几何变换</a></div><div class="nc"><a href="ch20.html"><i>20</i>多元微分学</a></div><div class="nc"><a href="ch21.html"><i>21</i>测度与积分</a></div><div class="nc"><a href="ch22.html"><i>22</i>长度、面积与体积</a></div><div class="nc"><a href="ch23.html"><i>23</i>流形、微分形式与曲率</a></div><div class="nc"><a href="ch24.html"><i>24</i>常微分方程与动力系统</a></div></details><details class="vol"><summary>第五卷 复分析与泛函分析</summary><div class="nc"><a href="ch25.html"><i>25</i>单复变函数论</a></div><div class="nc"><a href="ch26.html"><i>26</i>泛函分析与傅里叶分析</a></div><div class="nc"><a href="ch27.html"><i>27</i>变分法、分布与偏微分方程</a></div><div class="nc"><a href="ch28.html"><i>28</i>经典常数的算术性质</a></div></details><details class="vol"><summary>第六卷 概率、统计与计算</summary><div class="nc"><a href="ch29.html"><i>29</i>概率论的公理化基础</a></div><div class="nc"><a href="ch30.html"><i>30</i>随机变量、极限定理与统计</a></div><div class="nc"><a href="ch31.html"><i>31</i>高维概率与随机矩阵</a></div><div class="nc"><a href="ch32.html"><i>32</i>图、网络与随机结构</a></div><div class="nc"><a href="ch33.html"><i>33</i>随机过程与随机分析</a></div><div class="nc"><a href="ch34.html"><i>34</i>数值计算与最优化</a></div></details><details class="vol"><summary>第七卷 信息、学习与决策</summary><div class="nc"><a href="ch35.html"><i>35</i>信息论</a></div><div class="nc"><a href="ch36.html"><i>36</i>统计学习理论</a></div><div class="nc"><a href="ch37.html"><i>37</i>神经网络的数学</a></div><div class="nc"><a href="ch38.html"><i>38</i>图模型、变分推断与因果</a></div><div class="nc"><a href="ch39.html"><i>39</i>决策、博弈与强化学习</a></div></details><details class="vol"><summary>第八卷 现代数论与几何</summary><div class="nc"><a href="ch40.html"><i>40</i>代数拓扑</a></div><div class="nc"><a href="ch41.html"><i>41</i>李群、李代数与表示论</a></div><div class="nc"><a href="ch42.html"><i>42</i>代数数论与 p 进数</a></div><div class="nc"><a href="ch43.html"><i>43</i>交换代数与代数几何</a></div><div class="nc"><a href="ch44.html"><i>44</i>解析数论</a></div><div class="nc"><a href="ch45.html"><i>45</i>椭圆曲线、模形式与朗兰兹纲领</a></div></details><details class="vol"><summary>第九卷 前沿</summary><div class="nc"><a href="ch46.html"><i>46</i>算术张量几何</a></div><div class="nc"><a href="ch47.html"><i>47</i>凝聚数学与同伦类型论</a></div><div class="nc"><a href="ch48.html"><i>48</i>形式化证明与 AI 数学</a></div></details><div class="nx"><a href="deps.html">依赖关系</a><a href="terms.html">定义与定理索引</a><a href="status.html" aria-current="page">前沿状态</a><a href="about.html">使用说明与文献</a></div></div></nav>
+<main id="top"><div class="ch-h"><h1>前沿状态</h1></div><p>本页记录书中提到的近年结果处于什么核查阶段，截止日期为 2026 年 12 月 22 日。之后的进展请查原始来源。</p>
+<div class="tw"><table><caption>五种状态</caption>
+<thead><tr><th>标记</th><th>含义</th></tr>
+</thead>
+<tbody>
+<tr><td><span class="st st-ok">已确立</span></td><td>经同行评议，或学界普遍接受</td></tr>
+
+<tr><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td><td>Lean 证明通过独立内核检查，手稿尚无期刊接受</td></tr>
+
+<tr><td><span class="st st-pre">预印本，待核验</span></td><td>有公开论证，尚无独立确认</td></tr>
+
+<tr><td><span class="st st-disp">有争议</span></td><td>论证，或形式陈述是否忠实，受到公开质疑</td></tr>
+
+<tr><td><span class="st st-open">未解决</span></td><td>没有被接受的证明或反例</td></tr>
+
+</tbody></table></div><p>内核检查保证形式陈述可以由公理推出。形式陈述是否就是人们想说的那句话，要由人来核对。两件事分开判断，方法见 <a class="ref" id="r1" href="ch48.html">第 48 章</a>。除第一种外，各种状态的结果在本书中都不用于证明。</p>
+<h3 id="h1">数论</h3>
+<div class="tw"><table><thead><tr><th>问题</th><th>进展</th><th>状态</th></tr>
+</thead>
+<tbody>
+<tr><td>黎曼猜想，狄利克雷 <span class="katex" data-t="L"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span> 函数的广义黎曼猜想</td><td>Alpöge 借助 Claude，2026-11-20 公布 Lean 证明，约 1700 万行，随后有缩短版。没有完整的自然语言证明。人工审计仍在进行。</td><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td></tr>
+
+<tr><td>一切数域戴德金 <span class="katex" data-t="\zeta"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0738em;">ζ</span></span></span></span> 函数的扩展黎曼猜想</td><td>OpenAI，2026-12-12，145 页手稿与约 20 万行 Lean 代码，方法为算术张量几何（<a class="ref" id="r2" href="ch46.html">第 46 章</a>）。Sutherland 与 Rubinstein 各自独立重放检查通过。</td><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td></tr>
+
+<tr><td>abc 猜想</td><td>OpenAI，2026-12-11，含有效形式与固定数域的情形。Lean 检查通过。</td><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td></tr>
+
+<tr><td>abc 猜想，望月新一的论证</td><td>2012 年起公布。肖尔策与斯蒂克斯 2018 年指出推论 3.12 有缺口。</td><td><span class="st st-disp">有争议</span></td></tr>
+
+<tr><td>沙努尔猜想</td><td>OpenAI，2026-12-11，约 141 万行 Lean 代码，检查通过。推论包括 <span class="katex" data-t="\ee"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathrm">e</span></span></span></span> 与 <span class="katex" data-t="\pi"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">π</span></span></span></span> 代数独立。</td><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td></tr>
+
+<tr><td>BSD 猜想的秩等式</td><td>OpenAI，2026-12-19，不含首项系数公式。</td><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td></tr>
+
+<tr><td>BSD，解析秩 <span class="katex" data-t="0"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 与 <span class="katex" data-t="1"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 的秩等式</td><td>格罗斯—扎吉尔与科雷瓦金。</td><td><span class="st st-ok">已确立</span></td></tr>
+
+</tbody></table></div><p>克雷研究所仍把黎曼猜想列为未决。它的规则要求发表于合格刊物，满两年并获得普遍接受。</p>
+<h3 id="h2">分析、几何与物理</h3>
+<div class="tw"><table><thead><tr><th>问题</th><th>进展</th><th>状态</th></tr>
+</thead>
+<tbody>
+<tr><td>庞加莱猜想</td><td>佩雷尔曼，2002—2003。</td><td><span class="st st-ok">已确立</span></td></tr>
+
+<tr><td>光滑四维庞加莱猜想不成立</td><td>OpenAI，2026-12-04，附手稿与 Lean 证明，Anthropic 另有一份 Lean 证明，两份检查均通过（<a class="ref" id="r3" href="ch48-4.html">§48.4</a>）。手稿尚未经同行评议。</td><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td></tr>
+
+<tr><td>纳维—斯托克斯，带光滑外力的爆破</td><td>OpenAI，2026-09-08，附 Lean 证明。Bastounis 等指出 Lean 证明的中间估计与文字证明不对应，没有断言定理有错。</td><td><span class="st st-disp">有争议</span></td></tr>
+
+<tr><td>纳维—斯托克斯，无外力的爆破</td><td>Alpöge 与 Buckmaster，2026-11-20，数值证书未全部公开。</td><td><span class="st st-pre">预印本，待核验</span></td></tr>
+
+<tr><td>杨—米尔斯理论的存在性</td><td>OpenAI，2026-10-26。质量间隙部分无人宣称证明。</td><td><span class="st st-pre">预印本，待核验</span></td></tr>
+
+<tr><td>霍奇猜想</td><td>CM 阿贝尔簇情形有未核验的声明。</td><td><span class="st st-open">未解决</span></td></tr>
+
+<tr><td>雅可比猜想，三维</td><td>Alpöge 2026-07-19 借助 Claude 给出反例，用计算机代数系统可以直接验证（<a class="ref" id="r4" href="ch48.html">第 48 章</a>）。二维情形仍未解决。</td><td>反例可直接验证</td></tr>
+
+<tr><td>几何朗兰兹猜想</td><td>特征零、无分歧、整体情形，Gaitsgory、Raskin 等，2024 年五篇论文。Gaitsgory 获 2025 年突破奖。</td><td>见 <a class="ref" id="r5" href="ch45.html">第 45 章</a></td></tr>
+
+<tr><td>三维挂谷集猜想</td><td>王虹与 Zahl，2025 年 2 月。王虹获 2026 年菲尔兹奖。</td><td>见 <a class="ref" id="r6" href="ch26.html">第 26 章</a></td></tr>
+
+<tr><td>由硬球动力学推出流体方程</td><td>邓煜、Hani、马骁，2024—2025。邓煜获 2026 年菲尔兹奖。</td><td>见 <a class="ref" id="r7" href="ch27.html">第 27 章</a></td></tr>
+
+</tbody></table></div><h3 id="h3">计算与组合</h3>
+<div class="tw"><table><thead><tr><th>问题</th><th>进展</th><th>状态</th></tr>
+</thead>
+<tbody>
+<tr><td>矩阵乘法指数 <span class="katex" data-t="\omega"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ω</span></span></span></span></td><td>经同行评议的上界约为 <span class="katex" data-t="2.3716"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2.3716</span><span class="pn">。</span></span></span></span></td><td><span class="st st-ok">已确立</span></td></tr>
+
+<tr><td><span class="katex" data-t="\omega=9/4"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ω</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">9/4</span></span></span></span></td><td>OpenAI 2026 年 10 月与 11 月的手稿给出上界与下界，Pass 对上界另有初等构造（<a class="ref" id="r8" href="ch46.html">第 46 章</a>）。</td><td><span class="st st-pre">预印本，待核验</span></td></tr>
+
+<tr><td>P 与 NP</td><td>没有被接受的证明。</td><td><span class="st st-open">未解决</span></td></tr>
+
+<tr><td>忙碌海狸数 <span class="katex" data-t="S(5)=47176870"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mopen">(</span><span class="mord">5</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">47176870</span></span></span></span></td><td>bbchallenge 协作组 2024 年宣布，证明经 Coq 内核检查，论文发表于 STOC 2026（<a class="ref" id="r9" href="ch06-2.html">§6.2</a>）。</td><td><span class="st st-ok">已确立</span></td></tr>
+
+<tr><td>平面单位距离问题</td><td>OpenAI 内部模型 2026 年 5 月否定了埃尔德什的上界猜想，九位数学家核验了论证。</td><td>人工核验</td></tr>
+
+<tr><td>阿达马矩阵</td><td><span class="katex" data-t="2000"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2000</span></span></span></span> 以下先前未知的阶（含 <span class="katex" data-t="668"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">668</span><span class="pn">）</span></span></span></span>全部给出构造，2026-08-12。</td><td>构造可直接验证</td></tr>
+
+<tr><td>高维球堆积等十项结果</td><td>OpenAI，2026-08-01，均附 Lean 证明。</td><td><span class="st st-lean">形式证明已核查，未经同行评议</span></td></tr>
+
+</tbody></table></div><h3 id="h4">来源</h3>
+<ul>
+<li><a href="https://math.mit.edu/~drew/erh/" target="_blank" rel="noopener">Sutherland 对 ERH 形式证明的检查报告</a>，以及 <a href="https://math.mit.edu/~drew/abc/" target="_blank" rel="noopener">abc</a> 与 <a href="https://math.mit.edu/~drew/schanuel/" target="_blank" rel="noopener">沙努尔猜想</a>的报告</li>
+
+<li><a href="https://mrubinst.github.io/openai-erh-lean-check/" target="_blank" rel="noopener">Rubinstein 对 ERH 形式证明的检查报告</a></li>
+
+<li><a href="https://en.wikipedia.org/wiki/Riemann_hypothesis" target="_blank" rel="noopener">维基百科：黎曼猜想</a>，<a href="https://en.wikipedia.org/wiki/Extended_Riemann_hypothesis" target="_blank" rel="noopener">扩展黎曼猜想</a></li>
+
+</ul>
+
+<footer class="license">正文 <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans">CC BY-NC 4.0</a> · 网页代码 <a href="https://github.com/hmty-CHEN/math-book/blob/main/LICENSE-MIT.txt">MIT</a> · <a href="https://github.com/hmty-CHEN/math-book/blob/main/LICENSE.md">许可说明</a></footer></main>
+<div id="pop" hidden></div>
+
+<script src="../assets/book.js?v=mxz118p8"></script>
+</body>
+</html>

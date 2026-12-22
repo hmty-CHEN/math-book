@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使用说明与文献｜现代基础数学教程</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css?v=mxz118p8">
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('mt-theme');if(t)d.dataset.theme=t;var f=localStorage.getItem('mt-fs');if(f)d.style.setProperty('--fs',f+'px');if(localStorage.getItem('mt-side')==='0')d.classList.add('noside');if(Date.now()-sessionStorage.getItem('mt-turn')<1500)d.classList.add('hold')}catch(e){}})()</script>
+</head>
+<body class="" data-base="" data-assets="../assets/">
+<header id="bar">
+<button id="menu" aria-label="目录" title="目录"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg></button>
+<a class="home" href="../assets/../index.html">现代基础数学教程</a>
+<div id="back" hidden><button id="back-go" title="返回引用处（B）"></button><button id="back-x" title="清除返回记录" aria-label="清除返回记录">×</button></div>
+<div class="find"><input id="q" type="search" placeholder="搜索定义、定理" autocomplete="off" aria-label="搜索"><div id="hits" hidden></div></div>
+<button id="aa" aria-label="阅读设置" title="阅读设置" aria-expanded="false">Aa</button>
+<div id="set" hidden>
+<div class="row"><span>字号</span><span class="seg"><button id="fs-" aria-label="缩小字号">−</button><output id="fsv"></output><button id="fs+" aria-label="放大字号">+</button></span></div>
+<div class="row"><span>主题</span><span class="seg" id="theme"><button data-v="">自动</button><button data-v="light">浅色</button><button data-v="dark">深色</button></span></div>
+<div class="row"><span>滑动翻页</span><span class="seg" id="pull"><button data-v="">开</button><button data-v="0">关</button></span></div>
+</div>
+<div id="prog"></div>
+</header>
+<nav id="side" aria-label="目录"><div class="nav-in"><details class="vol" open><summary>第一卷 逻辑、集合与数系</summary><div class="nc"><a href="ch01.html"><i>1</i>形式逻辑与演绎体系</a></div><div class="nc"><a href="ch02.html"><i>2</i>公理集合论</a></div><div class="nc"><a href="ch03.html"><i>3</i>自然数与有限组合</a></div><div class="nc"><a href="ch04.html"><i>4</i>整数与初等数论</a></div><div class="nc"><a href="ch05.html"><i>5</i>有理数、实数与复数</a></div><div class="nc"><a href="ch06.html"><i>6</i>可计算性与不完备性</a></div></details><details class="vol"><summary>第二卷 代数结构</summary><div class="nc"><a href="ch07.html"><i>7</i>群、环与域</a></div><div class="nc"><a href="ch08.html"><i>8</i>多项式与代数方程</a></div><div class="nc"><a href="ch09.html"><i>9</i>线性代数</a></div><div class="nc"><a href="ch10.html"><i>10</i>模、张量积与多重线性代数</a></div><div class="nc"><a href="ch11.html"><i>11</i>域扩张与伽罗瓦理论</a></div><div class="nc"><a href="ch12.html"><i>12</i>范畴、函子与同调代数</a></div></details><details class="vol"><summary>第三卷 拓扑与一元分析</summary><div class="nc"><a href="ch13.html"><i>13</i>一般拓扑与度量空间</a></div><div class="nc"><a href="ch14.html"><i>14</i>一元微分学</a></div><div class="nc"><a href="ch15.html"><i>15</i>一元积分学与无穷级数</a></div><div class="nc"><a href="ch16.html"><i>16</i>初等函数与基本常数</a></div></details><details class="vol"><summary>第四卷 几何、多元分析与测度</summary><div class="nc"><a href="ch17.html"><i>17</i>欧氏几何与非欧几何</a></div><div class="nc"><a href="ch18.html"><i>18</i>内积空间与解析几何</a></div><div class="nc"><a href="ch19.html"><i>19</i>射影几何与几何变换</a></div><div class="nc"><a href="ch20.html"><i>20</i>多元微分学</a></div><div class="nc"><a href="ch21.html"><i>21</i>测度与积分</a></div><div class="nc"><a href="ch22.html"><i>22</i>长度、面积与体积</a></div><div class="nc"><a href="ch23.html"><i>23</i>流形、微分形式与曲率</a></div><div class="nc"><a href="ch24.html"><i>24</i>常微分方程与动力系统</a></div></details><details class="vol"><summary>第五卷 复分析与泛函分析</summary><div class="nc"><a href="ch25.html"><i>25</i>单复变函数论</a></div><div class="nc"><a href="ch26.html"><i>26</i>泛函分析与傅里叶分析</a></div><div class="nc"><a href="ch27.html"><i>27</i>变分法、分布与偏微分方程</a></div><div class="nc"><a href="ch28.html"><i>28</i>经典常数的算术性质</a></div></details><details class="vol"><summary>第六卷 概率、统计与计算</summary><div class="nc"><a href="ch29.html"><i>29</i>概率论的公理化基础</a></div><div class="nc"><a href="ch30.html"><i>30</i>随机变量、极限定理与统计</a></div><div class="nc"><a href="ch31.html"><i>31</i>高维概率与随机矩阵</a></div><div class="nc"><a href="ch32.html"><i>32</i>图、网络与随机结构</a></div><div class="nc"><a href="ch33.html"><i>33</i>随机过程与随机分析</a></div><div class="nc"><a href="ch34.html"><i>34</i>数值计算与最优化</a></div></details><details class="vol"><summary>第七卷 信息、学习与决策</summary><div class="nc"><a href="ch35.html"><i>35</i>信息论</a></div><div class="nc"><a href="ch36.html"><i>36</i>统计学习理论</a></div><div class="nc"><a href="ch37.html"><i>37</i>神经网络的数学</a></div><div class="nc"><a href="ch38.html"><i>38</i>图模型、变分推断与因果</a></div><div class="nc"><a href="ch39.html"><i>39</i>决策、博弈与强化学习</a></div></details><details class="vol"><summary>第八卷 现代数论与几何</summary><div class="nc"><a href="ch40.html"><i>40</i>代数拓扑</a></div><div class="nc"><a href="ch41.html"><i>41</i>李群、李代数与表示论</a></div><div class="nc"><a href="ch42.html"><i>42</i>代数数论与 p 进数</a></div><div class="nc"><a href="ch43.html"><i>43</i>交换代数与代数几何</a></div><div class="nc"><a href="ch44.html"><i>44</i>解析数论</a></div><div class="nc"><a href="ch45.html"><i>45</i>椭圆曲线、模形式与朗兰兹纲领</a></div></details><details class="vol"><summary>第九卷 前沿</summary><div class="nc"><a href="ch46.html"><i>46</i>算术张量几何</a></div><div class="nc"><a href="ch47.html"><i>47</i>凝聚数学与同伦类型论</a></div><div class="nc"><a href="ch48.html"><i>48</i>形式化证明与 AI 数学</a></div></details><div class="nx"><a href="deps.html">依赖关系</a><a href="terms.html">定义与定理索引</a><a href="status.html">前沿状态</a><a href="about.html" aria-current="page">使用说明与文献</a></div></div></nav>
+<main id="top"><div class="ch-h"><h1>使用说明与文献</h1></div><h3 id="h1">阅读次序</h3>
+<p>各章按逻辑依赖排列，证明只引用前文，从头阅读时不会遇到未建立的前提。也可以从任何一章开始，遇到不熟悉的定义或定理时点击引用查看，再返回原处。各章依赖哪些前章，见 <a href="deps.html">依赖关系</a>。</p>
+<p>若以机器学习为目的，可以依次阅读 <a class="ref" id="r1" href="ch09.html">第 9 章</a> 线性代数、<a class="ref" id="r2" href="ch18.html">第 18 章</a> 内积空间、<a class="ref" id="r3" href="ch20.html">第 20 章</a> 多元微分、<a class="ref" id="r4" href="ch29.html">第 29 章</a> 概率、<a class="ref" id="r5" href="ch30.html">第 30 章</a> 随机变量与统计、<a class="ref" id="r6" href="ch31.html">第 31 章</a> 高维概率、<a class="ref" id="r7" href="ch34.html">第 34 章</a> 最优化、<a class="ref" id="r8" href="ch35.html">第 35 章</a> 信息论，以及 <a class="ref" id="r9" href="ch36.html">第 36 章</a> 至 <a class="ref" id="r10" href="ch39.html">第 39 章</a> 的学习理论与决策。其中需要的极限、积分等结果，可由引用回到前文。</p>
+<h3 id="h2">翻页</h3>
+<p>每节一页，页内照常滚动。滚到页尾后稍停，再继续向下滚动，“下一页”下方的横线随之填满，填满后翻页。中途停下则退回，不会误翻。在页首向上滚动可以回到上一页的末尾。</p>
+<p>也可以点击页尾的“上一页”“下一页”，或按 <b>←</b>、<b>→</b> 键。右上角的 <b>Aa</b> 用于调整字号，选择浅色或深色，也可以关闭滑动翻页。左上角的按钮用于收起或展开目录。首页的“继续阅读”回到上次离开的位置。</p>
+<h3 id="h3">引用与返回</h3>
+<ul>
+<li>蓝色的“定理 7.1.5”一类文字是引用。鼠标停在上面时显示原文，点击后跳到该处。</li>
+
+<li>跳转后右下角出现“↩ 返回”按钮，点击它或按 <b>b</b> 键回到刚才的位置。连续跳转多次时逐层返回。目标条目的标题旁也有“↩ 返回引用处”，浏览器的后退键同样有效。</li>
+
+<li>条目下方的“用于……”列出后文引用该条目的位置。</li>
+
+<li>按 <b>/</b> 键搜索定义与定理。双击公式可以复制它的 LaTeX 源码。</li>
+
+</ul>
+<h3 id="h4">证明的约定</h3>
+<p>标为定理、命题、引理、推论的结果，除注明“证明从略”的以外，都给出完整证明。证明从略之处附有文献，并说明所缺的步骤。习题都附有解答，点击“提示与解答”展开。</p>
+<p>“前沿”栏目与各处注记中的近年结果不用于任何证明。它们的核查状态分为五种，含义与逐项清单见 <a href="status.html">前沿状态</a>。</p>
+<h3 id="h5">代码</h3>
+<p>Python 代码仅依赖标准库与 numpy，每段可以单独运行，所附输出已由程序运行核对。Lean 代码为 Lean 4 语法。</p>
+<h3 id="h6">总参考书目</h3>
+<p>每章末尾列有该章的文献。以下几种覆盖面较广，可与本书对照。</p>
+<ul>
+<li>N. Bourbaki, <i>Éléments de mathématique</i>。按结构与依赖组织数学的代表。</li>
+
+<li>S. Mac Lane, <i>Mathematics: Form and Function</i>, Springer, 1986。说明各数学分支怎样从共同的观念生长出来。</li>
+
+<li>T. Gowers, J. Barrow-Green, I. Leader 编, <i>The Princeton Companion to Mathematics</i>, Princeton University Press, 2008。各分支的概览。</li>
+
+<li>M. P. Deisenroth, A. A. Faisal, C. S. Ong, <i>Mathematics for Machine Learning</i>, Cambridge University Press, 2020。面向机器学习的数学基础，作者网站提供电子版。</li>
+
+<li><i>The Stacks Project</i>，在线。代数几何的开放参考书，标签与交叉引用的做法是本书引用系统的范例之一。</li>
+
+<li>Mathlib 文档，在线。Lean 4 的数学库，本书多数基础定理在其中有形式化版本。</li>
+
+</ul>
+
+<footer class="license">正文 <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans">CC BY-NC 4.0</a> · 网页代码 <a href="https://github.com/hmty-CHEN/math-book/blob/main/LICENSE-MIT.txt">MIT</a> · <a href="https://github.com/hmty-CHEN/math-book/blob/main/LICENSE.md">许可说明</a></footer></main>
+<div id="pop" hidden></div>
+
+<script src="../assets/book.js?v=mxz118p8"></script>
+</body>
+</html>
